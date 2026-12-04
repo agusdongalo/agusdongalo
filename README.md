@@ -1,23 +1,21 @@
-<!-- HEADER BANNER -->
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:09090b,100:18181b&height=180&section=header&text=DON%20GALO%20AGUS&fontSize=50&fontColor=f4f4f5&fontAlignY=42&desc=WEB%20DESIGNER%20%26%20FULL%20STACK%20DEVELOPER&descSize=16&descColor=d4af37&descAlignY=66" alt="Don Galo Agus Header" />
-</p>
+<!-- HEADER -->
+<div align="center">
+  <h1>DON GALO AGUS</h1>
+  <p><code>WEB DESIGNER & FULL STACK DEVELOPER</code></p>
+  <p>
+    <strong>Crafting high-contrast interfaces, scalable architectures, and maintainable full-stack applications.</strong>
+  </p>
+  <p>
+    <a href="https://agusdongalo.me" target="_blank">
+      <img src="https://img.shields.io/badge/PORTFOLIO-AGUSDONGALO.ME-09090b?style=for-the-badge&logo=vercel&logoColor=d4af37" alt="Portfolio" />
+    </a>
+    <a href="https://donstudio.agusdongalo.me" target="_blank">
+      <img src="https://img.shields.io/badge/STUDIO-DON%20STUDIO-18181b?style=for-the-badge&logo=framer&logoColor=f4f4f5" alt="Don Studio" />
+    </a>
+  </p>
+</div>
 
-<!-- ABOUT ME -->
-<p align="center">
-  <strong>Crafting high-contrast interfaces, scalable architectures, and maintainable full-stack applications.</strong>
-</p>
-
-<p align="center">
-  <a href="https://agusdongalo.me" target="_blank">
-    <img src="https://img.shields.io/badge/PORTFOLIO-AGUSDONGALO.ME-09090b?style=for-the-badge&logo=vercel&logoColor=d4af37" alt="Portfolio" />
-  </a>
-  <a href="https://donstudio.agusdongalo.me" target="_blank">
-    <img src="https://img.shields.io/badge/STUDIO-DON%20STUDIO-18181b?style=for-the-badge&logo=framer&logoColor=f4f4f5" alt="Don Studio" />
-  </a>
-</p>
-
-<br />
+<hr />
 
 <!-- TECH STACK -->
 <h3 align="center">⚡ CORE TECH STACK</h3>
@@ -98,7 +96,8 @@
   </a>
 </p>
 
-<!-- FOOTER BANNER -->
+<hr />
+
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:09090b,100:18181b&height=60&section=footer" alt="Footer" />
+  <sub>© 2026 Don Galo Agus • Built with precision.</sub>
 </p>
