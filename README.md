@@ -64,14 +64,14 @@
 <table align="center" width="100%">
   <tr>
     <td width="50%" valign="top">
-      <strong><a href="https://donstudio.agusdongalo.me" target="_blank">Don Studio Web Platform</a></strong><br />
+      <strong><a href="https://donstudio.agusdongalo.me" target="_blank">Don Studio Digital Solution</a></strong><br />
       <sub>Next.js • TypeScript • Tailwind CSS</sub><br /><br />
       Agency storefront showcasing bespoke web engineering solutions, tiered service architecture, and client workflows.
     </td>
     <td width="50%" valign="top">
-      <strong><a href="https://seoul-1988-s4vn.vercel.app" target="_blank">Seoul 1988 Korean Grill House</a></strong><br />
-      <sub>React • TypeScript • Modern UI</sub><br /><br />
-      Interactive restaurant platform featuring live menu filtering, cart ordering, reservations, and a built-in table grill timer.
+      <strong><a href="https://buildlog.agusdongalo.me" target="_blank">Buildlog — Blog & Gallery</a></strong><br />
+      <sub>Vite • TypeScript • Full Stack</sub><br /><br />
+      A combined digital journal and visual gallery platform built for documenting engineering milestones, sharing media reels, and publishing notes.
     </td>
   </tr>
 </table>
